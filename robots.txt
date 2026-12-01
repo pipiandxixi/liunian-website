@@ -1,3 +1,9 @@
+# Search engines and AI search/answer engines may read the whole site.
+# Crawlers that collect text to train AI models are asked not to: Liunian
+# promises not to train AI on users' notes, and the site follows the same line.
+# Blocking Google-Extended or Applebot-Extended does not affect Google Search,
+# AI Overviews, Safari or Spotlight; those use Googlebot and Applebot.
+
 User-agent: *
 Allow: /
 
@@ -10,6 +16,12 @@ Allow: /
 User-agent: Applebot
 Allow: /
 
+User-agent: DuckDuckBot
+Allow: /
+
+User-agent: DuckAssistBot
+Allow: /
+
 User-agent: OAI-SearchBot
 Allow: /
 
@@ -19,13 +31,38 @@ Allow: /
 User-agent: PerplexityBot
 Allow: /
 
+User-agent: Perplexity-User
+Allow: /
+
 User-agent: Claude-SearchBot
 Allow: /
 
-User-agent: ClaudeBot
+User-agent: Claude-User
 Allow: /
 
-User-agent: DuckAssistBot
-Allow: /
+# AI training crawlers
+User-agent: GPTBot
+Disallow: /
+
+User-agent: ClaudeBot
+Disallow: /
+
+User-agent: anthropic-ai
+Disallow: /
+
+User-agent: Google-Extended
+Disallow: /
+
+User-agent: Applebot-Extended
+Disallow: /
+
+User-agent: CCBot
+Disallow: /
+
+User-agent: meta-externalagent
+Disallow: /
+
+User-agent: Bytespider
+Disallow: /
 
 Sitemap: https://liunianai.com/sitemap.xml
