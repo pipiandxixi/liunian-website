@@ -185,3 +185,18 @@ footer a { color: var(--muted); margin-right: 18px; }
   .scenes-group { padding-top: 54px; }
 }
 @media (max-width: 500px) { .scene-aside { grid-template-columns: 1fr; } .scene-aside img { width: 130px; height: 190px; } }
+
+/* FAQ section on landing pages (the <details> rule above styles each question) */
+.faq { max-width: 760px; }
+.faq h2 { margin-bottom: 18px; }
+.faq details p { font-size: 16px; }
+
+/* comparison table */
+.compare-wrap { overflow-x: auto; margin-top: 8px; border: 1px solid var(--line); border-radius: 18px; background: var(--card); box-shadow: var(--shadow); }
+table.compare { width: 100%; border-collapse: collapse; font-size: 15.5px; min-width: 560px; }
+table.compare caption { caption-side: bottom; text-align: left; padding: 12px 18px 16px; color: var(--muted); font-size: 13.5px; }
+table.compare th, table.compare td { text-align: left; vertical-align: top; padding: 12px 18px; border-bottom: 1px solid var(--line); }
+table.compare thead th { font-size: 14px; color: var(--muted); font-weight: 600; }
+table.compare thead th.us { color: var(--sage); }
+table.compare tbody th { font-weight: 600; width: 30%; }
+table.compare tbody tr:last-child th, table.compare tbody tr:last-child td { border-bottom: 0; }

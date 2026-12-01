@@ -2,14 +2,14 @@
 
 > Liunian is a private voice, photo, video and text notebook for iPhone, with default on-device speech transcription and private iCloud sync. No Liunian account is required.
 
-- Website: https://liunianai.com/
-- Use cases & workflows: https://liunianai.com/use-cases/
-- Workflow – Voice Notes to Obsidian (Plus): https://liunianai.com/workflows/voice-notes-to-obsidian/
-- Workflow – Private On-Device Transcription: https://liunianai.com/workflows/private-offline-transcription/
-- Workflow – Apple Voice Memos Alternative: https://liunianai.com/workflows/apple-voice-memos-alternative/
+- Website (overview, features, Free vs Plus, FAQ): https://liunianai.com/
+- Use cases – voice journal, video diary, quick idea capture, To-Do and calendar follow-through: https://liunianai.com/use-cases/
+- Voice notes to Obsidian – on-device transcripts, Polished Transcript, knowledge base, Markdown export (Plus): https://liunianai.com/workflows/voice-notes-to-obsidian/
+- Private, offline voice notes – on-device transcription, no account, own iCloud, opt-in AI: https://liunianai.com/workflows/private-offline-transcription/
+- Apple Voice Memos alternative – side-by-side comparison table and switching FAQ: https://liunianai.com/workflows/apple-voice-memos-alternative/
 - App Store (iPhone): https://apps.apple.com/us/app/liunian-voice-video-notes/id6816302206
-- Support & FAQ: https://liunianai.com/support/
-- Privacy Policy: https://liunianai.com/privacy/
+- Support & FAQ – account, offline use, sync, subscriptions, refunds, data deletion: https://liunianai.com/support/
+- Privacy Policy – what each AI feature sends and when: https://liunianai.com/privacy/
 - Terms of Use: https://liunianai.com/terms/
 - Contact: mailto:support@liunianai.com
 
@@ -55,9 +55,91 @@
   - Everything in Free, plus 3× longer recordings (up to 3 minutes for voice notes, up to 90 seconds for video notes).
   - All AI features included: **AI Daily**, **Polished Transcript**, and the **Personal Knowledge Base** with **Markdown export**.
 
+## Compared with Apple Voice Memos
+
+Voice Memos (built into iPhone) is better for long recordings such as lectures, meetings and music. Liunian is for short voice notes, videos, photos and text on one daily timeline.
+
+| | Apple Voice Memos | Liunian |
+|---|---|---|
+| Price | Free, built in | Free; optional Plus subscription |
+| Account | None beyond Apple Account | None beyond Apple Account |
+| Recording length | Long recordings | Voice up to 60 s (3 min with Plus) |
+| Transcripts | Yes, on supported iPhones and languages | Yes, on device by default, every voice note and video |
+| Video with transcript | No | Up to 30 s (90 s with Plus) |
+| Photos and text notes | No | Yes, same timeline |
+| To-Do, reminders, Add to Calendar | No | Yes, user-chosen |
+| Notes on a map | No | Yes (Footprint) |
+| AI recap, Markdown export | No | Plus: AI Daily, Polished Transcript, knowledge base with Markdown export |
+
+Voice Memos details checked against Apple's Voice Memos user guide in December 2026. Full table: https://liunianai.com/workflows/apple-voice-memos-alternative/#compare
+
 ## Explicit Product Boundaries & Privacy Commitments
 
 - **No hands-free recording while locked**: The Lock Screen / Control Center button opens Liunian into its recording view after the user unlocks the phone; it does not record covertly or without unlocking.
 - **Manual task & calendar control**: Liunian does not automatically turn every spoken sentence into a task or calendar entry. The user decides which notes become To-Dos or reminders, and Add to Calendar creates a separate confirmed event rather than a two-way calendar sync.
 - **Transparent AI data handling**: By default, notes never leave the user's device and private iCloud. AI features (Plus) and optional cloud transcription send only the specific content required for that request after explaining what is sent and obtaining user consent. User content is never sold, used for advertising, or used to train AI models.
 - **One-step data deletion**: Users can delete individual notes or use *Settings → Data → Delete all data* to remove all notes, files, AI Daily summaries and the knowledge base from their device and iCloud in one step.
+
+## Common Questions
+
+Generated from the FAQ on each page of the website; the page is the source.
+
+### From https://liunianai.com/
+
+- **What is Liunian?** Liunian is a private voice, photo, video and text notebook for iPhone. Hold to talk, hold to shoot a short video, take a photo or type a line, and each note lands on a daily timeline with its time and, if you allow it, its place. Voice notes and videos are transcribed on your iPhone so you can search what you said.
+- **Is Liunian free?** Yes. Recording, on-device transcripts, search, To-Do, reminders, Add to Calendar, the Footprint map and iCloud sync are free, with voice notes up to 60 seconds and videos up to 30 seconds each. Plus is an optional monthly subscription with a 14-day free trial for new subscribers; it triples recording length and adds AI Daily, Polished Transcript and the personal knowledge base.
+- **Do I need an account?** No. There is no sign-up or login. Your notes stay on your iPhone and sync through your own iCloud when iCloud is on.
+- **Are voice notes transcribed on my iPhone?** Yes, by default. Every voice note and the speech in every video is transcribed on your iPhone with timestamps, at no cost and without an internet connection. Cloud transcription is optional and only used if you choose it.
+- **Can I keep a voice journal or video diary with Liunian?** Yes. Talk for a minute or shoot a short clip, and it becomes that day's entry with a transcript, time and place. Notes are grouped by day, so you can scroll back through weeks, jump months with the timeline rail, or see them on a map. With Plus, AI Daily writes a recap of any day.
+- **How is Liunian different from Apple Voice Memos?** Voice Memos is built for audio recordings, including long ones. Liunian keeps short voice notes, videos, photos and text together on one timeline, and lets you turn any note into a To-Do, a reminder or a calendar event. See the side-by-side comparison.
+- **Can I export my notes to Obsidian?** Yes, with Plus. The personal knowledge base links the people, places and topics in your notes and exports them as Markdown files you can open in Obsidian. See the Obsidian workflow.
+- **Can Liunian read my notes?** No. Notes live on your iPhone and in your own iCloud, which we cannot read. Content leaves your iPhone only when you use an AI feature or cloud transcription, and Liunian tells you what it sends first. We don't sell data, show ads, or train AI models on your notes. How private transcription works.
+
+### From https://liunianai.com/use-cases/
+
+- **Can I use Liunian as a video diary?** Yes. Hold the camera button to record a short clip, up to 30 seconds on Free and 90 seconds with Plus. It is kept with its time, place and a transcript of what was said, on a timeline grouped by day.
+- **Can I use it to catch ideas before I forget them?** Yes. Hold to talk and let go; the idea is saved with a transcript you can search later. Add the Lock Screen or Control Center button to get to recording faster after unlocking.
+- **Does Liunian create tasks from what I say automatically?** No. You choose which notes become To-Dos, reminders or calendar events, so passing thoughts don't clutter your list.
+- **Can I save links and articles to read later?** Yes. Share a link, text or photos from Safari or another app to Liunian, add a line on why you kept it, and it lands in Review Later.
+
+### From https://liunianai.com/support/
+
+- **Does Liunian work offline?** Yes. Recording voice, photo, video and text notes—and default on-device speech transcription—work on your iPhone without an internet connection. iCloud sync and Plus AI features require a network connection.
+- **How is Liunian different from Apple Voice Memos or a traditional diary app?** Liunian brings hold-to-talk voice notes, short videos (up to 30 seconds on Free, 90 seconds on Plus), photos and text onto one timeline. Voice notes and videos are transcribed on your iPhone by default so you can search what you said, see notes on a map with Footprint, turn notes into To-Dos or reminders, or connect people and topics in a personal knowledge base. Explore ways to use Liunian for everyday examples.
+- **Can I use Liunian for quick voice brain dumps on iPhone?** Yes. Hold the microphone bar to talk and release to save—your recording lands on the daily timeline with a free on-device transcript and timestamps. You can also open Liunian from its Lock Screen or Control Center button (after unlocking your iPhone). With Plus, Polished Transcript turns spoken rambling into clean written text without filler words.
+- **Which features are free, and what is included in Plus?** Free includes unlimited voice notes (up to 60 seconds each) and video notes (up to 30 seconds each), photo and text notes, unlimited on-device transcription with timestamps, full-text timeline search, To-Do, Reminders, Review Later, Add to Calendar, Footprint map, Dashboard, Lock Screen button, Share Sheet extension, and private iCloud sync with no account required. Plus (monthly subscription with a 14-day free trial for new subscribers) adds 3× longer recordings (up to 3 minutes of voice and 90 seconds of video) and all AI features: AI Daily recaps, Polished Transcript, and the Personal Knowledge Base with Markdown export for Obsidian.
+- **How do To-Do, reminders and Add to Calendar work?** You decide which notes need follow-through: add any note to the built-in To-Do list, save it in Review Later, or give it a reminder. When a note has a reminder, choose Add to Calendar to review and confirm a separate event in the iPhone's calendar editor. Later edits in Liunian do not update that calendar copy.
+- **Can I export my notes to Obsidian or Markdown?** Yes. With Plus, the personal knowledge base organizes the people, places and topics mentioned in your notes and lets you export them as Markdown files for continued use in tools such as Obsidian.
+- **How do I manage or cancel Plus?** Plus is an auto-renewing subscription billed by Apple. Open Settings on your iPhone, tap your name, then Subscriptions. You can also manage it from the plan page inside Liunian. Cancelling stops the next renewal; you keep Plus until the period you paid for ends.
+- **How do I restore Plus on a new iPhone?** Open the plan page in Liunian and tap Restore Purchases, signed in with the Apple Account that bought it.
+- **How do I get a refund?** Refunds are handled by Apple. Visit reportaproblem.apple.com.
+- **My notes aren't syncing between devices.** Check that both devices are signed in to the same Apple Account, that iCloud Drive is on, and that Liunian is allowed to use iCloud in Settings › your name › iCloud. Sync can take a minute or two on a good connection.
+- **What does Liunian send when I use AI?** Only what an AI feature needs for that request, and only after you agree the first time. Voice notes are transcribed on your iPhone by default. The privacy policy lists exactly what each feature sends.
+- **How do I delete my data?** To remove your notes and their files from your device and iCloud, open Liunian Settings › Data › Delete all data. You can also delete individual notes. Our server does not keep your notes, audio or photos; see the privacy policy for the limited AI results and service records it keeps. To ask what we hold about you, or to have it deleted, write to support@liunianai.com.
+- **Which languages does Liunian support?** English and Simplified Chinese. If your iPhone uses another language, Liunian shows English.
+
+### From https://liunianai.com/workflows/voice-notes-to-obsidian/
+
+- **Can I send iPhone voice notes to Obsidian?** Yes, with Plus. Liunian transcribes voice notes on your iPhone, and the personal knowledge base exports the people, places and topics in your notes as Markdown files you can add to your Obsidian vault.
+- **Is there an Obsidian plugin?** No. Liunian exports Markdown files and you choose where to put them in your vault. It does not sync into Obsidian automatically.
+- **What does the export contain?** Markdown pages for the people, places, projects and topics in your notes, each linking back to the notes that mention them.
+- **What is free and what needs Plus?** Recording, on-device transcripts, search, To-Do and iCloud sync are free. Polished Transcript, AI Daily, the knowledge base and Markdown export need Plus, which has a 14-day free trial for new subscribers.
+- **Can I capture ideas quickly without opening the app first?** Add Liunian's button to the Lock Screen or Control Center. After you unlock your iPhone it opens straight to recording, so you can hold and talk.
+- **Does Polished Transcript change my original transcript?** No. It shows your spoken words rewritten as clean text, without filler words and repetition; you decide whether to copy it or add it to the note. The original transcript stays as it was.
+
+### From https://liunianai.com/workflows/private-offline-transcription/
+
+- **Does Liunian work without an internet connection?** Yes. Recording voice, photo, video and text notes and the default on-device transcription all work offline. iCloud sync and Plus AI features need a connection.
+- **Is transcription really done on my iPhone?** Yes, by default. Speech in voice notes and videos is transcribed on your iPhone, so the audio is not uploaded to produce a transcript. Cloud transcription is optional and only used if you turn it on.
+- **Do I need to create an account?** No. Liunian has no sign-up, login or user profile. Notes sync through your own iCloud, which we cannot read.
+- **What is sent when I use an AI feature?** Only the content that request needs, such as the day's notes for an AI Daily recap, and only after Liunian explains what it will send and you agree. The privacy policy lists what each feature sends.
+- **Are my notes used to train AI models?** No. Your notes are never sold, used for advertising, or used to train AI models.
+- **How do I delete everything?** Open Settings → Data → Delete all data in Liunian. It removes your notes, media, AI Daily summaries and knowledge base from your iPhone and iCloud.
+
+### From https://liunianai.com/workflows/apple-voice-memos-alternative/
+
+- **Is Liunian a replacement for Apple Voice Memos?** Not for everything. Keep Voice Memos for long recordings such as lectures, interviews or music. Liunian is for short voice notes, videos, photos and text you want on a timeline, searchable, and ready to turn into To-Dos or calendar plans.
+- **Does Liunian transcribe like Voice Memos?** Yes. Liunian transcribes every voice note and the speech in every short video on your iPhone by default, with timestamps, and you can search across all of them alongside your written notes.
+- **How long can a voice note be?** Up to 60 seconds on Free and 3 minutes with Plus. Videos can be up to 30 seconds on Free and 90 seconds with Plus. There is no limit on how many you record.
+- **Can I import my existing Voice Memos?** No, Liunian does not import audio files. You can share text, links or photos to Liunian from other apps with the Share Sheet; they land in Review Later.
+- **Does Liunian work on the Lock Screen?** You can add Liunian's button to the Lock Screen or Control Center. Pressing it opens Liunian ready to record after you unlock your iPhone; it does not record while the phone is locked.
