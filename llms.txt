@@ -3,6 +3,7 @@
 > Liunian is a private voice, photo, video and text notebook for iPhone, with default on-device speech transcription and private iCloud sync. No Liunian account is required.
 
 - Website (overview, features, Free vs Plus, FAQ): https://liunianai.com/
+- Guides – all how-tos, comparisons and workflows in one place: https://liunianai.com/guides/
 - Use cases – voice journal, video diary, quick idea capture, To-Do and calendar follow-through: https://liunianai.com/use-cases/
 - Voice notes to Obsidian – on-device transcripts, free Markdown export, Polished Transcript and linked knowledge base pages (Plus): https://liunianai.com/workflows/voice-notes-to-obsidian/
 - Private, offline voice notes – on-device transcription, no account, own iCloud, opt-in AI: https://liunianai.com/workflows/private-offline-transcription/
